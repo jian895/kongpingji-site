@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 344 367" fill="#902f45">
+  <title>空瓶记</title>
+  <defs>
+    <mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="344" height="367">
+      <rect width="344" height="367" fill="#fff"/>
+      <path d="M24 268C82 213 140 190 204 211C259 229 303 276 357 338" fill="none" stroke="#000" stroke-width="24" stroke-linecap="round"/>
+      <path d="M0 286H84V247Z" fill="#000"/>
+    </mask>
+  </defs>
+  <g mask="url(#cut)">
+    <path d="M0 0H84V286H0Z"/>
+    <path d="M176 42C279 78 334 170 334 286H250C250 197 219 133 164 99C151 91 139 86 126 82C142 67 158 54 176 42Z"/>
+  </g>
+  <path d="M29 286C86 236 139 219 197 238C244 254 280 292 324 344" fill="none" stroke="#902f45" stroke-width="30" stroke-linecap="square"/>
+</svg>
