@@ -104,12 +104,10 @@ function setupBrandFilters() {
   const filters = document.querySelector('.filters');
   const buttons = filters.querySelectorAll('button');
   const brands = document.querySelectorAll('.brand-grid [data-type]');
-  const inquiry = document.querySelector('.brand-inquiry');
   const count = document.querySelector('#brands-title sup');
   filters.hidden = false;
   buttons.forEach(button => button.addEventListener('click', () => {
     const type = button.dataset.filter;
-    inquiry.hidden = type === 'all';
     buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
     let total = 0;
     brands.forEach(brand => {

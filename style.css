@@ -327,6 +327,7 @@ nav a[aria-current]::after, nav a:hover::after { transform: translateX(-50%) sca
   border-bottom: 1px solid var(--line);
 }
 .brand-grid img { width: 64%; aspect-ratio: 2/1; opacity: .86; mix-blend-mode: multiply; }
+#ongredients img { width: 51%; aspect-ratio: auto; }
 .brand-grid .brand-inquiry { background: #f2dfdc; color: var(--dark-wine); }
 .brand-inquiry a {
   width: 100%;
@@ -341,8 +342,18 @@ nav a[aria-current]::after, nav a:hover::after { transform: translateX(-50%) sca
 }
 .brand-inquiry a:hover { background: var(--wine); color: white; }
 .brand-inquiry svg { width: 1em; }
+.brands:has([data-filter="skincare"][aria-pressed="true"]) .brand-inquiry {
+  grid-column: 1 / -1;
+  aspect-ratio: auto;
+  min-height: 65px;
+}
 @media (min-width: 721px) {
   .brands:has([data-filter="makeup"][aria-pressed="true"]) .brand-grid { grid-template-columns: repeat(3, 1fr); }
+  .brands:has([data-filter="all"][aria-pressed="true"]) .brand-grid li:nth-last-child(-n+2) {
+    grid-column: span 2;
+    aspect-ratio: 4/1;
+  }
+  .brands:has([data-filter="all"][aria-pressed="true"]) #ongredients img { width: 29%; }
 }
 .note { color: #746363; font-size: 12px; letter-spacing: .06em; }
 
